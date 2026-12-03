@@ -1,0 +1,263 @@
+*{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+}
+header{
+    background-color: gray;
+    padding: 15px;
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    width: 100%;
+    color:white;
+    font-size: 15px;
+}
+header a{
+    color: white;
+    font-size: 20px;
+}
+nav{
+    background-color: lightgreen;
+    width: 100%;
+    height: 500px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: aliceblue;
+    font-size: 40px;
+}
+nav img{
+    width: 150px;
+    height: 150px;
+    border-radius: 150px;
+    border: 5px;
+}
+.main{
+    width: 100%;
+    height: 1000;
+    text-align: center;
+}
+.pic1{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.pic2{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.main .box1{
+    width: 300px;
+    height: 200px;
+    border: 5px solid black;
+    background-color: aqua;
+    position: relative;
+    overflow: hidden;
+}
+.main .box2{
+    width: 300px;
+    height: 200px;
+    border: 5px solid black;
+    background-color: coral;
+    position: relative;
+    overflow: hidden;
+}
+.main .box3{
+    width: 300px;
+    height: 200px;
+    border: 5px solid black;
+    background-color: lightslategray;
+    position: relative;
+    overflow: hidden;
+}
+.main .box4{
+    width: 300px;
+    height: 200px;
+    border: 5px solid black;
+    background-color: lightgoldenrodyellow;
+    position: relative;
+    overflow: hidden;
+}
+.main .box5{
+    width: 300px;
+    height: 200px;
+    border: 5px solid black;
+    background-color: lightcoral;
+    position: relative;
+    overflow: hidden;    
+}
+.main .box6{
+    width: 300px;
+    height: 200px;
+    border: 5px solid black;
+    background-color: lightblue;
+    position: relative;
+    overflow: hidden;
+}
+.box1:hover, .box2:hover, .box3:hover, .box4:hover,
+.box5:hover, .box6:hover{
+    background-color: lightseagreen;
+    border: 2px solid black;
+}
+.main img{
+    overflow: 0%;
+    width: 150px;
+    height: 100px;
+    border-radius: 300px;
+    margin: 30px;
+}
+
+.main .box1::after,
+.main .box2::after,
+.main .box3::after,
+.main .box4::after,
+.main .box5::after,
+.main .box6::after{
+    content: "+";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: #1abc9c;
+    color: white;
+    font-size: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+}
+.main .box1:hover::after,
+.main .box2:hover::after,
+.main .box3:hover::after,
+.main .box4:hover::after,
+.main .box5:hover::after,
+.main .box6:hover::after{
+    opacity: 0.9;
+}
+.about{
+    background-color: lightgreen;
+    width: 100%;
+    height: 300px;
+    text-align: center;
+    margin: 15px 0px;
+    padding: 20px;
+}
+.text1{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    padding-left: 50px;
+}
+.about button{
+    width: 200px;
+    height: 50px;
+    background-color: lightgreen;
+}
+.about button:active{
+    background-color: aqua;
+}
+.contact{
+    background-color: white;
+    flex-direction: column;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 20px;
+}
+.contact button{
+    margin: 20px;
+    margin-right: 560px;
+    width: 70px;
+    height: 50px;
+    background-color: cadetblue;
+}
+.contact input{
+    border-bottom: 2px solid black;
+    border-top-style: hidden;
+    border-left-style: hidden;
+    border-right-style: hidden;
+    border-bottom-style: solid;
+    width: 600px;
+}
+.contact button:active{
+    background-color: brown;
+}
+
+footer{
+    background-color: gray;
+    color: white;
+}
+
+.fot{
+    display: flex;
+    justify-content: center;
+    gap: 120px;
+    padding: 60px 20px;
+    text-align: center;
+    flex-wrap: wrap;
+}
+
+.box{
+    width: 300px;
+}
+
+.box h1{
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 22px;
+}
+
+.box p{
+    font-size: 15px;
+    line-height: 24px;
+    color: white;
+}
+
+.box p a{
+    color: blueviolet;
+    text-decoration: underline;
+}
+
+.icons{
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+}
+
+.icons a{
+    width: 42px;
+    height: 42px;
+    border: 1.5px solid white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    background: white;
+}
+
+.icons a img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.icons a:hover{
+    transform: scale(1.1);
+}
+
+.copyright{
+    background-color: black;
+    text-align: center;
+    padding: 18px 0;
+}
+
+.copyright p{
+    font-size: 12px;
+    color: white;
+}
