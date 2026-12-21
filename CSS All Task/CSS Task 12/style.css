@@ -18,14 +18,14 @@ header{
     padding: 10px;
 }
 .but a{
-    color: black;
-    font-size: 25px;
+    color: rgb(58, 57, 57);
+    font-size: 20px;
     text-decoration: none;
 
 }
 .but a:hover{
     color: black;
-    font-size: 30px;
+    font-size: 25px;
     border-bottom: 2px solid black;
 }
 .host{
@@ -37,12 +37,12 @@ header{
 }
 .host a{
     color: black;
-    font-size: 25px;
+    font-size: 20px;
     text-decoration: none;
 }
 .host a:hover{
-    color: lightslategrey;
-    font-size: 30px;
+    color: gray;
+    font-size: 25px;
     border-bottom: 2px solid gray;
 }
 .search{
@@ -56,105 +56,166 @@ header{
     width: 600px;
     height: 70px;
     border-radius: 80px;
-    border: 1px solid black;
+   border: 1px solid black;
 }
+.search input:hover{
+    background-color: rgb(36, 36, 36);
+    font-size: 20px;
+}
+
 .main-1{
     display: grid;
-    grid-template-columns: repeat(7 , 300px);
+    grid-template-columns: repeat(5 , 300px);
     grid-template-rows: repeat(1 , 250px);
     gap: 20px;
-
     align-content: center;
+    justify-content: left;
+    margin-left: 10px;
+    
 }
 
 .main-1 .box1{
     width: 300px;
     height: 300px;
-    border: 5px solid black
-    ;
-
+}
+.main-1 .box1:hover{
+    border-bottom: 2px solid black;
+    font-size: 20px;
 }
 .box1 img{
     width: 290px;
-    height: 200px;
+    height: 230px;
+    border-radius: 50px;
+    
 
 }
-
-
-
-
-
+.box1 h2{
+    text-align: center;
+}
 footer{
-    background-color: gray;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(14, 6, 15);
     color: white;
+    height: 120px;
+    padding: 20px;
+    
 }
-
 .fot{
     display: flex;
     justify-content: center;
-    gap: 120px;
-    padding: 60px 20px;
-    text-align: center;
-    flex-wrap: wrap;
-}
-
-.box{
-    width: 300px;
-}
-
-.box h1{
-    font-size: 20px;
-    font-weight: bold;
-    margin-bottom: 22px;
-}
-
-.box p{
-    font-size: 15px;
-    line-height: 24px;
-    color: white;
-}
-
-.box p a{
-    color: blueviolet;
-    text-decoration: underline;
-}
-
-.icons{
-    display: flex;
-    justify-content: center;
-    gap: 8px;
-}
-
-.icons a{
-    width: 42px;
-    height: 42px;
-    border: 1.5px solid white;
-    border-radius: 50%;
-    display: flex;
     align-items: center;
+}
+footer img{
+    width: 100px;
+    height: 100px;
+}*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+header{
+    background-color: rgb(211, 204, 204);
+    height: 250px;
+}
+.first{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo img{
+    width: 150px;
+    height: 100px;
+    padding: 10px;
+}
+.but a{
+    color: rgb(58, 57, 57);
+    font-size: 20px;
+    text-decoration: none;
+
+}
+.but a:hover{
+    color: black;
+    font-size: 25px;
+    border-bottom: 2px solid black;
+}
+.host{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    padding-right: 50px;
+    
+}
+.host a{
+    color: black;
+    font-size: 20px;
+    text-decoration: none;
+}
+.host a:hover{
+    color: gray;
+    font-size: 25px;
+    border-bottom: 2px solid gray;
+}
+.search{
+    display: flex;
     justify-content: center;
-    overflow: hidden;
-    background: white;
+    align-items: center;
 }
-
-.icons a img{
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    border-radius: 50%;
-}
-
-.icons a:hover{
-    transform: scale(1.1);
-}
-
-.copyright{
-    background-color: black;
+.search input{
     text-align: center;
-    padding: 18px 0;
+    font-size: 20px;
+    width: 600px;
+    height: 70px;
+    border-radius: 80px;
+   border: 1px solid black;
+}
+.search input:hover{
+    background-color: rgb(36, 36, 36);
+    font-size: 20px;
 }
 
-.copyright p{
-    font-size: 12px;
+.main-1{
+    display: grid;
+    grid-template-columns: repeat(5 , 300px);
+    grid-template-rows: repeat(1 , 250px);
+    gap: 20px;
+    align-content: center;
+    justify-content: left;
+    margin-left: 10px;
+    
+}
+
+.main-1 .box1{
+    width: 300px;
+    height: 300px;
+}
+.main-1 .box1:hover{
+    border-bottom: 2px solid black;
+    font-size: 20px;
+}
+.box1 img{
+    width: 290px;
+    height: 230px;
+    border-radius: 50px;
+    
+
+}
+.box1 h2{
+    text-align: center;
+}
+footer{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(14, 6, 15);
     color: white;
+    height: 120px;
+    padding: 20px;
+    
+}
+.fot{
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
