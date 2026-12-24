@@ -8,7 +8,43 @@ body {
     max-width: 800px;
     margin-left: auto;
     margin-right: auto;
+    display: grid;
+    grid-template-areas: "header header"
+                         "main main"
+                         "footer footer";
 }
+header{
+    grid-area: header;
+}
+.section html-assignments{
+    grid-area: main;
+}
+.section css-assignments{
+    grid-area: footer;
+}
+@media screen and (min-width:768px) and (max-width:1023px){
+    .mq{
+        grid-template-areas: "header header header"
+                             "main main main"
+                             "footer footer footer";
+    }
+}
+@media screen and (min-width:400px) and (max-width:767px) {
+    .mq{
+        grid-template-areas: "header"
+                             "main"
+                             "footere";
+    }
+}
+@media screen and (max-width: 400px) {
+  .mq {
+    display: none;
+  }
+}
+
+
+
+
 
 h1 {
     text-align: center;
